@@ -5,3 +5,5 @@
 根據上述兩項線上執行環境的搭建, 所衍生的協同實習題目為:
 
 是否能夠強化 http://mde.tw/vecp2018/lua/SchoolProject/ 專案, 讓機械設計工程師可以利用瀏覽器上的 Lua 語法 (功能如 http://lab.kmol.info/blog/brython-programming-environment.html 所示), 除了編寫與產品設計分析有關的程式外, 還具備存檔與 2D 機構模擬分析的功能.
+
+練習影片；https://youtu.be/_bFssqpcdoc
